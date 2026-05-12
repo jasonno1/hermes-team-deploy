@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+profiles/*/sessions/
+profiles/*/logs/
+profiles/*/ssh_keys/
